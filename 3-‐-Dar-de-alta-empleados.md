@@ -4,7 +4,7 @@ Una vez que hayas configurado el módulo y definido el **Gestor de Datos**, podr
 
 ---
 
-# ✅ 1. Requisitos previos
+# 1. ✅ Requisitos previos
 
 Antes de poder dar de alta un empleado:
 
@@ -16,7 +16,7 @@ Antes de poder dar de alta un empleado:
 
 ---
 
-# ⚙️ 2. Crear perfiles de empleados
+# 2. ⚙️ Crear perfiles de empleados
 
 1. Ingresa al menú de **Configuraciones** del módulo de empleados.
 2. En la primera sección llamada **EMPLEADOS**, verás tres submenús.
@@ -34,7 +34,7 @@ Antes de poder dar de alta un empleado:
 
 ---
 
-# 📂 3. Gestión de empleados activos
+# 3. 📂 Gestión de empleados activos
 
 Una vez creados los perfiles, podrás gestionarlos fácilmente desde el módulo:
 
@@ -49,7 +49,7 @@ En las opciones disponibles podrás:
 
 ---
 
-# 🛠️ 4. Vista general del módulo
+# 4. 🛠️ Vista general del módulo
 
 A través del panel principal del módulo, podrás consultar y administrar todos los perfiles activos:
 
@@ -57,7 +57,7 @@ A través del panel principal del módulo, podrás consultar y administrar todos
 
 ---
 
-# 🚨 Recomendación
+🚨 Recomendación
 
 Siempre asegúrate de:
 
