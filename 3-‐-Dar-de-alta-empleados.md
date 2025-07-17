@@ -1,4 +1,4 @@
-# 👥 Inicializar empleados
+👥 Inicializar empleados
 
 Una vez que hayas configurado el módulo y definido el **Gestor de Datos**, podrás comenzar a gestionar a tus empleados.
 
@@ -66,6 +66,6 @@ Siempre asegúrate de:
 
 ---
 
-# 🎉 ¡Listo!
+🎉 ¡Listo!
 
 Ahora puedes gestionar empleados dentro del módulo o desde el menú de configuraciones, según lo necesites.
