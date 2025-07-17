@@ -1,11 +1,3 @@
-# ERP para Nextcloud — Módulo de Gestión de Empleados y Recursos Humanos
-
-Desarrollado por: Luis Ángel
-Versión: Beta 2025
-Licencia: GNU AGPL v3
-
----
-
 ## 📄 Descripción general
 
 Este módulo ERP para Nextcloud permite a las empresas gestionar de forma integral la información de empleados, departamentos, puestos, equipos y beneficios, con una integración nativa en el ecosistema Nextcloud.
@@ -88,25 +80,3 @@ Configuraciones globales del módulo:![Configuraciones](https://raw.githubuserco
 3. Roles y permisos refinados.
 4. Desarrollo de manuales técnicos y de usuario.
 5. Preparar una versión estable de código abierto.
-
----
-
-## 🔒 Licencia
-
-GNU Affero General Public License v3 (AGPL-3.0) — Software libre para su uso, modificación y distribución bajo los términos de la licencia. Las modificaciones y las interacciones en red requieren la divulgación del código fuente.
-
----
-
-## 🤝 Contribuciones
-
-Este módulo está destinado para uso interno y colaboración con otras firmas interesadas en soluciones ERP personalizadas sobre Nextcloud.
-
-Se aceptan colaboraciones y sugerencias.
-
----
-
-## 🚀 Estado actual
-
-* Módulo funcional en entorno de producción interno.
-* Beta pública en preparación.
-* Documentación en desarrollo.
