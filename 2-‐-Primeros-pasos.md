@@ -1,4 +1,4 @@
-# 📋 Primeros pasos – Configuración inicial
+📋 Primeros pasos – Configuración inicial
 
 Antes de comenzar a usar el módulo de empleados (crear empleados, equipos o gestionar cualquier información), es **necesario realizar la configuración inicial** del módulo.
 
@@ -34,7 +34,7 @@ Al seleccionarlo:
 
 ---
 
-## 🔄 Cambio de Gestor de Datos
+🔄 Cambio de Gestor de Datos
 
 <details>
 <summary><strong>¿Necesitas cambiar el Gestor de Datos?</strong></summary>
@@ -47,7 +47,7 @@ Puedes hacerlo desde estas mismas configuraciones. El módulo moverá automátic
 
 ---
 
-3. ✅ ¡Listo!
+✅ ¡Listo!
 
 Una vez seleccionado el Gestor de Datos, el módulo quedará configurado y listo para su uso.
 Puedes comenzar a crear empleados, áreas, equipos y gestionar toda la información del personal. 🎉
