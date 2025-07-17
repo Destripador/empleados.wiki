@@ -12,7 +12,7 @@ El módulo utiliza los **grupos de Nextcloud** para controlar los niveles de acc
 
 # 📋 ¿Cómo asignar niveles de acceso a los empleados?
 
-## 🔑 1. Nivel administrativo (Admin)
+## 1. Nivel administrativo (Admin)
 
 - Los **administradores de Nextcloud** ya forman parte del grupo `admin`.
 - Para asignar este rol a otro usuario:
@@ -20,7 +20,7 @@ El módulo utiliza los **grupos de Nextcloud** para controlar los niveles de acc
 
 ---
 
-## 👥 2. Nivel Recursos Humanos (Capital Humano)
+## 2. Nivel Recursos Humanos (Capital Humano)
 
 - Permite gestionar empleados, vacaciones, ahorros y generar reportes.
 
@@ -36,7 +36,7 @@ Pasos para asignar:
 
 ---
 
-## 👤 3. Nivel Empleados (Automático)
+## 3. Nivel Empleados (Automático)
 
 - Al dar de alta un empleado desde el menú correspondiente, se asigna automáticamente este nivel básico.
 - Los empleados podrán acceder a su expediente y funcionalidades limitadas, sin permisos administrativos.
