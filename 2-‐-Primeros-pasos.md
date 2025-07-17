@@ -4,7 +4,7 @@ Antes de comenzar a usar el módulo de empleados (crear empleados, equipos o ges
 
 ---
 
-## ⚙️ 1. Accede a la Configuración del Módulo
+# ⚙️ 1. Accede a la Configuración del Módulo
 
 Desde el menú administrativo de Nextcloud, ingresa a la sección de **Configuraciones administrativas**:
 
@@ -16,7 +16,7 @@ Dentro de las opciones, selecciona la pestaña **Configuraciones** del módulo:
 
 ---
 
-## 📁 2. Define el Gestor de Datos
+# 📁 2. Define el Gestor de Datos
 
 Al final de la sección de configuraciones, encontrarás el apartado llamado **Gestor de Datos**:
 
@@ -34,7 +34,7 @@ Al seleccionarlo:
 
 ---
 
-## 🔄 Cambio de Gestor de Datos
+# 🔄 Cambio de Gestor de Datos
 
 <details>
 <summary><strong>¿Necesitas cambiar el Gestor de Datos?</strong></summary>
@@ -47,7 +47,7 @@ Puedes hacerlo desde estas mismas configuraciones. El módulo moverá automátic
 
 ---
 
-## ✅ 3. ¡Listo!
+# ✅ 3. ¡Listo!
 
 Una vez seleccionado el Gestor de Datos, el módulo quedará configurado y listo para su uso.
 Puedes comenzar a crear empleados, áreas, equipos y gestionar toda la información del personal. 🎉
